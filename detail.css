@@ -1,0 +1,44 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  font-family: 'Source Sans Pro', sans-serif;
+}
+.containerr{
+  margin: 30px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.detailImage{
+  flex-basis: 50%;
+
+}
+.detailImage img{
+  width: 85%;
+  border-radius: 10%;
+
+}
+.detailDescription{
+  flex-basis: 45%;
+  margin: 25px;
+  border-top: 1px solid;
+  border-bottom: 1px solid;
+
+}
+.detailList{
+  padding: 50px;
+}
+ul{
+  position: relative;
+}
+ul li{
+  padding-top: 5px;
+  font-weight: 600;
+}
+input{
+  position: absolute;
+  bottom: 2px;
+  right: 5px;
+}

@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <?php
+        @include 'logo.php';
+        $page = '';
+        @include 'menu.php';
+     ?>
+
+<div class="service" id="description">
+
+  <h1>OUR SERVICES</h1>
+  <p>We at SR car sales, provide our cutomers with wide range of car selections. We have deals with car producers to bring our beloved customers best offers. You can get different kinds of cars with different brand, color, year and model</p>
+</div>
+<?php
+  @include 'footer.php';
+ ?>
+  </body>
+</html>

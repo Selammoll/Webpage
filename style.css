@@ -1,0 +1,198 @@
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body{
+
+}
+/**** logo and title******/
+.logodiv{
+  display: flex;
+  margin: 0 25%;
+}
+.logo img{
+  width: 100px;
+}
+.title2{
+  margin-top: 10%;
+}
+/***** navigation ******/
+.menu{
+
+  background-color: lightblue;
+  text-align: center;
+  position: relative;
+  z-index: 50;
+}
+.menu ul{
+  display: inline-flex;
+  list-style: none;
+  color: black;
+}
+.menu ul li{
+  width: 150px;
+  margin: 10px 30px;
+  padding: 15px;
+}
+.menu ul li a{
+  text-decoration: none;
+  color: black;
+  padding: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+.active, .menu ul li:hover{
+  background: white;
+  border-radius: 40px;
+}
+.sub-menu-1{
+  display: none;
+}
+.menu ul li:hover .sub-menu-1{
+  display: block;
+  position: absolute;
+  background: lightblue;
+  margin-top: 15px;
+  margin-left: 0px;
+  border-radius: 10px;
+}
+.menu ul li:hover .sub-menu-1 ul{
+  display: block;
+  margin: 8px;
+}
+.menu ul li:hover .sub-menu-1 ul li{
+  width: 150px;
+  padding: 15px;
+  background: transrarent;
+  border-radius: 022;
+  text-align: left;
+}
+.sub-menu-2{
+  display:none;
+}
+.sub:hover .sub-menu-2{
+  display: block;
+  position: absolute;
+  margin-top: -20px;
+  margin-left: 140px;
+  background-color: lightblue;
+}
+.landing {
+    display: grid;
+    height: 100%;
+}
+.landingImg {
+  max-width: 100%;
+  max-height: 100vh;
+  margin: auto;
+  }
+/*** welcome*****/
+.welcome{
+  text-align: center;
+  margin-top:
+}
+
+/****parter and servies****/
+#description{
+  text-align: center;
+  margin: 8% 25% 14%;
+}
+.partners li{
+  list-style: none;
+}
+
+.service , .partners{
+  background-color:rgba(173, 216, 230 , 0.5);
+  background-image: url("bg4.jpg");
+  padding: 15px;
+}
+.partners ul{
+  background-color: rgba(153, 153, 153 , 0.5);
+}
+/****cars*****/
+.container-to-make-it-flex{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 0 1%;
+}
+.cars{
+  font-family: 'Lora', serif;
+  width: 17%;
+  min-width: 200px;
+  margin: 10px 0 10px 15px;
+  padding: 0px 0px 10px;
+  border:1px solid black;
+  border-radius: 20px;
+  box-shadow: 10px 10px 10px  rgba(0, 0, 0,0.2);
+  transition: 0.5s ease;
+}
+.cars:hover{
+  box-shadow: 10px 10px 10px  rgba(0, 0, 0,0.4);
+  cursor: pointer;
+}
+.cars img{
+  width: 100%;
+  border-radius: 20px 20px 0 0;
+}
+.titles{
+  margin-left: 15px;
+  padding: 5px;
+  position: sticky;
+  top: 54px;
+  background-color: rgb(250, 250, 250);
+  border-radius: 15px;
+}
+.car-detail{
+  padding-left: 5px;
+}
+h4{
+  text-decoration:underline;
+}
+.cars span,h3{
+  font-style: italic;
+  font-weight:lighter;
+}
+.footerr{
+  background-color: lightblue;
+  background-size: cover;
+  font-size: 15px;
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right:0;
+}
+.socials a{
+  text-decoration: none;
+  color: #000;
+  width: 10px;
+  display: inline;
+  margin: 20px 10px 0px 10px;
+  padding: 5px;
+  margin-top: 20px;
+}
+.btnn{
+  background: white;
+  color: darkred;
+  font-size: 1.2em;
+  padding: 3px 20px;
+  text-decoration: none;
+}
+.btnn:hover{
+  background: darkred;
+  color: white;
+}
+.btnnn{
+  background: white;
+  color: green;
+  font-size: 1.2em;
+  padding: 3px 20px;
+  text-decoration: none;
+}
+.btnnn:hover{
+  background: green;
+  color: white;
+}
